@@ -1,0 +1,48 @@
+# Build artifacts
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+
+# Packages (use global cache)
+packages/
+*.nupkg
+*.snupkg
+
+# Coverage
+**/coverage.*
+*.coverage
+*.coveragexml
+*.opencover.xml
+
+# Logs
+*.log
+
+# Visual Studio / IDE
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains / Rider
+.idea/
+*.iml
+_ReSharper*/
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated code
+*.g.cs
+*.g.i.cs
+
+# Temp
+*.tmp
+~$*
